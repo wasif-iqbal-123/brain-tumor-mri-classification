@@ -1,0 +1,25 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Backups & Local Workspaces
+*.bak
+*.pdsbak
+*.workspace
+*.log
+*.dwl
+*.dwl2
+
+# Dataset & Model Weights
+dataset/
+Training/
+Testing/
+model_outputs/
+*.pth
+*.pt
+*.ckpt
+__pycache__/
+.ipynb_checkpoints/
